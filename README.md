@@ -251,7 +251,6 @@ In Side Quest your heroes run together, and in Night Drive you drive side by sid
 - **Sensitive chats stay out.** Chats that look sensitive (health, money, relationships, legal and similar) are hidden from the creative part.
 - **Titles stay off the slides.** Chat titles and Claude Code project names don't appear unless you ask for them.
 - **Claude checks the share cards** and keeps private details such as names, employers and health off them before building.
-- **Your real age is never shown.** Claude Age comes from typing patterns. If you've told Claude your age before, the Claude Age lands a little under it; your real age, and where it came from, never appear in the wrap or the chat.
 - **Duo Passes and Friend Codes** carry only what your share cards show.
 - **The artifact is private** until you choose to share it.
 
