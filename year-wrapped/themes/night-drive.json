@@ -1,0 +1,87 @@
+{
+ "id": "night-drive",
+ "name": "Night Drive",
+ "blurb": "Your year as an endless synthwave highway. Your pace sets the speed, your peak hour sets the sky. Steer, boost, drive.",
+ "skin": "neon",
+ "backdrop": {
+  "kind": "world",
+  "world": "synthwave"
+ },
+ "icons": "voxel",
+ "music": "synthwave",
+ "fonts": {
+  "display": "Audiowide",
+  "body": "Exo 2"
+ },
+ "display_weight": 400,
+ "palette": [
+  "#ff2fd2",
+  "#00f0ff",
+  "#fff35c",
+  "#ff8a3d",
+  "#a46bff"
+ ],
+ "colors": {
+  "bg": "#0b0221",
+  "ink": "#ffffff",
+  "muted": "#d7c4ff",
+  "panel": "#160634",
+  "panel2": "#24094d",
+  "panel_ink": "#ffffff",
+  "edge": "#00f0ff",
+  "accent": "#ff4fd8",
+  "accent2": "#00f0ff",
+  "good": "#7cff6b",
+  "bad": "#ff2a5f",
+  "hud": "#ffffff"
+ },
+ "labels": {
+  "title": {
+   "where": "Ignition",
+   "cta": "Start the engine",
+   "play": "Start the drive",
+   "skip": "Skip to my wrap"
+  },
+  "sheet": {
+   "where": "Dashboard",
+   "title": "Your year on the dash"
+  },
+  "clock": {
+   "where": "Night shift"
+  },
+  "genres": {
+   "where": "Top stations",
+   "tag": "Your most-played station",
+   "title": "Your top stations"
+  },
+  "age": {
+   "where": "Driver's licence",
+   "tag": "Age on your Claude licence"
+  },
+  "scale": {
+   "where": "Odometer",
+   "tag": "Odometer",
+   "title": "Your year, measured in famous books and journeys"
+  },
+  "bingo": {
+   "where": "Road bingo",
+   "tag": "Road trip bingo"
+  },
+  "cut": {
+   "where": "Postcard",
+   "tag": "Your year, on a postcard"
+  },
+  "battle": {
+   "where": "Roast rap",
+   "tag": "Live from the parking lot"
+  },
+  "save": {
+   "where": "Last exit",
+   "title": "End of the road. See you in 2027"
+  },
+  "game": {
+   "checkpoint": "Checkpoint",
+   "reveal": "Your {year} Claude Wrap"
+  }
+ }
+}

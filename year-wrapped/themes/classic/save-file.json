@@ -1,0 +1,75 @@
+{
+ "id": "save-file",
+ "name": "Save File",
+ "blurb": "Your year as a 16-bit RPG: quests, a boss battle, an inventory and a class card.",
+ "skin": "pixel",
+ "backdrop": {
+  "kind": "pixel",
+  "scenes": [
+   "night_city",
+   "room",
+   "sunset",
+   "meadow",
+   "mountains",
+   "campus",
+   "dungeon",
+   "space"
+  ]
+ },
+ "icons": "pixel",
+ "music": "chiptune",
+ "fonts": {
+  "display": "Pixelify Sans",
+  "body": "Atkinson Hyperlegible"
+ },
+ "colors": {
+  "bg": "#070a2b",
+  "ink": "#ffffff",
+  "muted": "#c9cff5",
+  "panel": "#2d43c4",
+  "panel2": "#0f1866",
+  "panel_ink": "#ffffff",
+  "edge": "#eef1ff",
+  "accent": "#ffd34d",
+  "accent2": "#ff7a9a",
+  "good": "#59e38c",
+  "bad": "#b0263a",
+  "hud": "#ffffff"
+ },
+ "labels": {
+  "age": {
+   "where": "Character level",
+   "tag": "Your character level is"
+  },
+  "genres": {
+   "where": "Skill tree",
+   "tag": "Your main skill",
+   "title": "Your skill tree"
+  },
+  "eras": {
+   "where": "Chapters",
+   "tag": "Your {year}, in chapters"
+  },
+  "word": {
+   "where": "Spell of the year",
+   "tag": "The spell you cast most"
+  },
+  "bingo": {
+   "where": "Side quest board",
+   "tag": "Side quest board"
+  },
+  "love": {
+   "where": "Buff",
+   "tag": "The buff you give Claude"
+  },
+  "twin": {
+   "where": "Party member",
+   "tag": "Your party member is"
+  },
+  "scale": {
+   "where": "Distance travelled",
+   "tag": "Distance travelled",
+   "title": "Your year, measured in legendary tomes and voyages"
+  }
+ }
+}

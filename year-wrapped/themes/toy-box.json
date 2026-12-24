@@ -1,0 +1,68 @@
+{
+ "id": "toy-box",
+ "name": "Toy Box",
+ "blurb": "Squishy toys with faces, one per handful of chats, coloured by genre. Tilt to slosh them, tap to make them hop.",
+ "skin": "brutal",
+ "backdrop": {
+  "kind": "world",
+  "world": "physics"
+ },
+ "icons": "voxel",
+ "music": "marimba",
+ "fonts": {
+  "display": "Bricolage Grotesque",
+  "body": "DM Sans"
+ },
+ "display_weight": 800,
+ "palette": [
+  "#ff4f8b",
+  "#ffc93c",
+  "#3a86ff",
+  "#06d6a0",
+  "#b388ff",
+  "#ff8c42"
+ ],
+ "colors": {
+  "bg": "#fff4e0",
+  "ink": "#1a1a2e",
+  "muted": "#4a4a66",
+  "panel": "#ffffff",
+  "panel2": "#ffe066",
+  "panel_ink": "#1a1a2e",
+  "edge": "#1a1a2e",
+  "accent": "#e8336f",
+  "accent2": "#2f6fe0",
+  "good": "#06a77d",
+  "bad": "#e8414a",
+  "hud": "#1a1a2e"
+ },
+ "labels": {
+  "title": {
+   "where": "Toy box",
+   "cta": "Open the box",
+   "play": "Open the box",
+   "skip": "Skip to my wrap"
+  },
+  "genres": {
+   "where": "Toy shelf",
+   "tag": "Your favourite toy",
+   "title": "Your toy shelf"
+  },
+  "bingo": {
+   "where": "Sticker sheet",
+   "tag": "Sticker sheet"
+  },
+  "cut": {
+   "where": "Playset",
+   "tag": "Your year, as a playset"
+  },
+  "battle": {
+   "where": "Playground roast",
+   "tag": "Playground roast rap"
+  },
+  "save": {
+   "where": "Tidy up",
+   "title": "Back in the box. Same time next year"
+  }
+ }
+}

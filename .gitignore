@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.skill
+# personal data: never commit exports or built wraps
+data-*.zip
+conversations*.zip
+conversations.json
+claude-wrap*.html
+wrap-out/

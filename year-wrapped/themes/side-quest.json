@@ -1,0 +1,102 @@
+{
+ "id": "side-quest",
+ "name": "Side Quest",
+ "blurb": "A side-scrolling platformer: a hoodie hero and a hover-bot run your year, stomp bugs and bump chat blocks full of your numbers.",
+ "skin": "arcade",
+ "backdrop": {
+  "kind": "world",
+  "world": "platformer"
+ },
+ "icons": "pixel",
+ "music": "arcade",
+ "fonts": {
+  "display": "Pixelify Sans",
+  "body": "Nunito"
+ },
+ "display_weight": 700,
+ "palette": [
+  "#ff4f8b",
+  "#ffb703",
+  "#3d5bd9",
+  "#2fbf71",
+  "#a35bff"
+ ],
+ "colors": {
+  "bg": "#8fdcff",
+  "ink": "#1b1340",
+  "muted": "#3a3270",
+  "panel": "#ffffff",
+  "panel2": "#fff0c2",
+  "panel_ink": "#1b1340",
+  "edge": "#1b1340",
+  "accent": "#e0306e",
+  "accent2": "#ffb703",
+  "good": "#1f9e57",
+  "bad": "#e0304a",
+  "hud": "#1b1340"
+ },
+ "night_colors": {
+  "bg": "#2a1d6e",
+  "ink": "#ffffff",
+  "muted": "#d6ccff",
+  "hud": "#ffffff"
+ },
+ "labels": {
+  "title": {
+   "where": "Press start",
+   "cta": "Press start",
+   "play": "Press start",
+   "skip": "Skip to my wrap"
+  },
+  "sheet": {
+   "where": "Stats screen",
+   "title": "Your stats"
+  },
+  "clock": {
+   "where": "Day and night cycle"
+  },
+  "genres": {
+   "where": "World map",
+   "tag": "Your most-visited world",
+   "title": "Worlds you visited"
+  },
+  "age": {
+   "where": "Player level",
+   "tag": "Your player level is"
+  },
+  "bingo": {
+   "where": "Achievements",
+   "tag": "Achievement board"
+  },
+  "ach": {
+   "where": "Trophy room"
+  },
+  "class": {
+   "where": "Character select"
+  },
+  "cut": {
+   "where": "Level map",
+   "tag": "Your year, as a level"
+  },
+  "battle": {
+   "where": "Cutscene",
+   "tag": "Cutscene: Claude roasts your year"
+  },
+  "save": {
+   "where": "Save point",
+   "title": "Game saved"
+  },
+  "scale": {
+   "where": "Distance run",
+   "tag": "Distance run"
+  },
+  "eras": {
+   "where": "Chapters",
+   "tag": "Your {year}, chapter by chapter"
+  },
+  "game": {
+   "checkpoint": "Checkpoint",
+   "reveal": "Level complete: your Claude Wrap"
+  }
+ }
+}

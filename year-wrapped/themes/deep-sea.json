@@ -1,0 +1,75 @@
+{
+ "id": "deep-sea",
+ "name": "Deep Sea",
+ "blurb": "Your genres as schools of fish, the bigger the share the bigger the school. The story sinks deeper as you go, until the plankton glows.",
+ "skin": "abyss",
+ "backdrop": {
+  "kind": "world",
+  "world": "ocean"
+ },
+ "icons": "voxel",
+ "music": "ocean",
+ "fonts": {
+  "display": "Fredoka",
+  "body": "Nunito"
+ },
+ "display_weight": 700,
+ "palette": [
+  "#ffd166",
+  "#ff7b6b",
+  "#7df9ff",
+  "#b388ff",
+  "#06d6a0",
+  "#ff8ad8"
+ ],
+ "colors": {
+  "bg": "#053a5c",
+  "ink": "#effcff",
+  "muted": "#a9dcef",
+  "panel": "#04263a",
+  "panel2": "#0a4a6a",
+  "panel_ink": "#effcff",
+  "edge": "#7df9ff",
+  "accent": "#ffd166",
+  "accent2": "#7df9ff",
+  "good": "#06d6a0",
+  "bad": "#ff7b6b",
+  "hud": "#effcff"
+ },
+ "labels": {
+  "title": {
+   "where": "Surface",
+   "cta": "Dive in",
+   "play": "Start the dive",
+   "skip": "Skip to my wrap"
+  },
+  "sheet": {
+   "where": "Sonar",
+   "title": "Your year on sonar"
+  },
+  "genres": {
+   "where": "Schools",
+   "tag": "Your biggest school of fish",
+   "title": "Your schools"
+  },
+  "age": {
+   "where": "Dive age",
+   "tag": "Your Claude age, in dive years"
+  },
+  "cut": {
+   "where": "Shipwreck",
+   "tag": "Found on the sea floor"
+  },
+  "battle": {
+   "where": "Reef roast",
+   "tag": "Roast rap on the reef"
+  },
+  "save": {
+   "where": "Surface",
+   "title": "Back up for air"
+  },
+  "game": {
+   "checkpoint": "Depth marker"
+  }
+ }
+}

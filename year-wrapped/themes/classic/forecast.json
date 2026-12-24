@@ -1,0 +1,188 @@
+{
+ "id": "forecast",
+ "name": "Forecast",
+ "blurb": "Your year as a weather broadcast: heatwaves, the storm of the year and a long-range outlook.",
+ "skin": "broadcast",
+ "backdrop": {
+  "kind": "radar"
+ },
+ "icons": "none",
+ "music": "ambient",
+ "fonts": {
+  "display": "Red Hat Display",
+  "body": "Red Hat Text"
+ },
+ "colors": {
+  "bg": "#0b1433",
+  "ink": "#ffffff",
+  "muted": "#a9b7e8",
+  "panel": "#0b1433",
+  "panel2": "#16245a",
+  "panel_ink": "#ffffff",
+  "edge": "#4fc1c6",
+  "accent": "#f7e463",
+  "accent2": "#e8452c",
+  "good": "#4fc1c6",
+  "bad": "#e8452c",
+  "hud": "#ffffff"
+ },
+ "labels": {
+  "title": {
+   "where": "Live",
+   "tag": "Year-end forecast, {year}",
+   "title": "{owner} {year} with Claude: the forecast",
+   "cta": "Start the forecast",
+   "menu": [],
+   "hint": "Tap the right side for the next map, the left side to go back. Sound on for the thunder."
+  },
+  "sheet": {
+   "where": "Current conditions",
+   "tag": "Current conditions",
+   "playing_since": "Records since {since}",
+   "class_prefix": "Climate",
+   "chats": "Chats opened",
+   "messages": "Messages sent",
+   "days": "Days with activity",
+   "words_you": "Words you sent",
+   "words_claude": "Words that came back",
+   "novels": "Total accumulation: about {novels} novels of words, {ratio} for every one of yours."
+  },
+  "vibes": {
+   "where": "Current conditions",
+   "tag": "Estimated conditions",
+   "note": "No station data (export), so these are estimates."
+  },
+  "clock": {
+   "where": "Hourly outlook",
+   "tag": "Hourly outlook",
+   "title": "Peak activity at {hour}",
+   "streak": "Longest heatwave",
+   "streak_note": "{start} to {end}, active every day.",
+   "heat_note": "Midnight at left, 11pm at right. {late}% of activity fell between 10pm and 5am."
+  },
+  "npc": {
+   "where": "Weather alerts",
+   "who": "Claude, chief meteorologist"
+  },
+  "quests": {
+   "where": "Prevailing winds",
+   "tag": "Prevailing winds",
+   "title": "What blew through {year}"
+  },
+  "map": {
+   "where": "12-month radar",
+   "tag": "12-month radar",
+   "title": "The year, front by front"
+  },
+  "boss": {
+   "where": "Storm of the year",
+   "tag": "Storm of the year",
+   "default_name": "The big one",
+   "stat": "Messages in the storm",
+   "note": "Made landfall {date} and lasted about {hours} hours."
+  },
+  "inv": {
+   "where": "Totals",
+   "tag": "Precipitation totals",
+   "title": "What fell this year",
+   "items": {
+    "thanks": "Thank-yous",
+    "corrections": "Try-agains",
+    "why": "“But why?”",
+    "shorter": "Asked for shorter",
+    "em_claude": "Em dashes from Claude",
+    "abs_right": "“You’re absolutely right”",
+    "midnight": "After midnight",
+    "code": "Code blocks",
+    "files": "Files shared"
+   }
+  },
+  "code": {
+   "where": "Terminal front",
+   "tag": "A front moves through the terminal",
+   "title": "{prompts} prompts in Claude Code"
+  },
+  "ach": {
+   "where": "Records broken",
+   "intro": "If {year} gave out awards, you’d get:"
+  },
+  "select": {
+   "where": "Running the models",
+   "tag": "Running the models",
+   "title": "Crunching {chats}…"
+  },
+  "class": {
+   "where": "Your climate",
+   "tag": "Your climate type",
+   "vibe": "Estimated climate"
+  },
+  "cut": {
+   "where": "Satellite image",
+   "tag": "Satellite image of {year}"
+  },
+  "poem": {
+   "where": "Calm before the storm",
+   "tag": "Calm before the storm"
+  },
+  "rap": {
+   "where": "Thunder",
+   "tag": "Thunderstorm warning: a rap",
+   "play": "Play with voice",
+   "beat": "Thunder only"
+  },
+  "roast": {
+   "where": "Severe weather",
+   "tag": "Severe weather warning",
+   "title": "Take shelter"
+  },
+  "movie": {
+   "where": "Disaster movie",
+   "tag": "Coming to cinemas: {genre}"
+  },
+  "next": {
+   "where": "Long-range outlook",
+   "tag": "Long-range outlook for {next}",
+   "who": "Claude, signing off"
+  },
+  "save": {
+   "where": "That’s the forecast",
+   "tag": "That’s the forecast",
+   "title": "Share the forecast",
+   "cards_tag": "Weather maps"
+  },
+  "age": {
+   "where": "Feels like",
+   "tag": "Your Claude age feels like"
+  },
+  "genres": {
+   "where": "Prevailing winds",
+   "tag": "Prevailing wind",
+   "title": "Your prevailing winds"
+  },
+  "eras": {
+   "where": "Seasons",
+   "tag": "Your {year}, season by season"
+  },
+  "word": {
+   "where": "Word in the air",
+   "tag": "Word in the air this year"
+  },
+  "bingo": {
+   "where": "Storm watch",
+   "tag": "Storm watch bingo"
+  },
+  "love": {
+   "where": "Climate",
+   "tag": "Your Claude climate"
+  },
+  "twin": {
+   "where": "Twin front",
+   "tag": "A front matching yours:"
+  },
+  "scale": {
+   "where": "Rainfall totals",
+   "tag": "Rainfall totals",
+   "title": "Your year's rainfall, in famous books and journeys"
+  }
+ }
+}

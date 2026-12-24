@@ -1,0 +1,75 @@
+{
+ "id": "starmap",
+ "name": "Starmap",
+ "blurb": "Every chat is a star. Your genres are the spiral arms and the year spirals out from January. Spin it, zoom it, tap a star.",
+ "skin": "hud",
+ "backdrop": {
+  "kind": "world",
+  "world": "galaxy"
+ },
+ "icons": "voxel",
+ "music": "cosmos",
+ "fonts": {
+  "display": "Chakra Petch",
+  "body": "IBM Plex Sans"
+ },
+ "display_weight": 700,
+ "palette": [
+  "#b388ff",
+  "#64ffda",
+  "#ffd54f",
+  "#ff8a80",
+  "#82b1ff",
+  "#f48fb1"
+ ],
+ "colors": {
+  "bg": "#05040f",
+  "ink": "#efeaff",
+  "muted": "#b9b0e8",
+  "panel": "#0d0a24",
+  "panel2": "#1a1440",
+  "panel_ink": "#efeaff",
+  "edge": "#b388ff",
+  "accent": "#ffd54f",
+  "accent2": "#64ffda",
+  "good": "#64ffda",
+  "bad": "#ff8a80",
+  "hud": "#efeaff"
+ },
+ "labels": {
+  "title": {
+   "where": "Launch",
+   "cta": "Launch",
+   "play": "Catch your year",
+   "skip": "Skip to my wrap"
+  },
+  "sheet": {
+   "where": "Telemetry",
+   "title": "Mission telemetry"
+  },
+  "clock": {
+   "where": "Orbit"
+  },
+  "genres": {
+   "where": "Spiral arms",
+   "tag": "Your brightest arm",
+   "title": "Your spiral arms"
+  },
+  "age": {
+   "where": "Star age",
+   "tag": "Your Claude age, in light years"
+  },
+  "cut": {
+   "where": "Observatory",
+   "tag": "Spotted through the telescope"
+  },
+  "battle": {
+   "where": "Roast rap",
+   "tag": "Roast rap in zero gravity"
+  },
+  "save": {
+   "where": "Re-entry",
+   "title": "Coming home. See you next orbit"
+  }
+ }
+}

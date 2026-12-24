@@ -1,0 +1,81 @@
+{
+ "id": "chalkboard",
+ "name": "Chalkboard",
+ "blurb": "Your year as a café menu board: today's specials, house blends and a tip jar.",
+ "author": "Example custom theme",
+ "skin": "paper",
+ "backdrop": {
+  "kind": "bands"
+ },
+ "icons": "none",
+ "music": "jazz",
+ "fonts": {
+  "display": "Caveat Brush",
+  "body": "Nunito",
+  "brand": "Caveat Brush"
+ },
+ "colors": {
+  "bg": "#1f2a24",
+  "ink": "#f4f1e8",
+  "muted": "#b9c2bb",
+  "panel": "#1f2a24",
+  "panel2": "#2b3a32",
+  "panel_ink": "#f4f1e8",
+  "edge": "#f4f1e8",
+  "accent": "#ffcf5c",
+  "accent2": "#ff8a7a",
+  "good": "#9be3a8",
+  "bad": "#ff8a7a",
+  "hud": "#f4f1e8"
+ },
+ "labels": {
+  "title": {
+   "where": "Menu",
+   "masthead": "The Claude Café",
+   "tag": "Year-end menu, {year}",
+   "title": "{owner} {year}, served daily",
+   "cta": "See the menu",
+   "menu": []
+  },
+  "sheet": {
+   "where": "The house numbers",
+   "tag": "On the house",
+   "chats": "Orders placed",
+   "messages": "Messages sent",
+   "days": "Days you came in"
+  },
+  "quests": {
+   "where": "Today's specials",
+   "tag": "Today's specials",
+   "title": "What you ordered most"
+  },
+  "inv": {
+   "where": "Tip jar",
+   "tag": "Tip jar",
+   "title": "What you left behind"
+  },
+  "ach": {
+   "where": "Wall of fame"
+  },
+  "class": {
+   "where": "Your usual",
+   "tag": "Your usual order"
+  },
+  "rap": {
+   "where": "Open mic",
+   "tag": "Open mic night",
+   "play": "Play with voice",
+   "beat": "Beat only"
+  },
+  "roast": {
+   "where": "Customer reviews",
+   "tag": "One-star reviews",
+   "title": "Honestly?"
+  },
+  "save": {
+   "where": "Last orders",
+   "tag": "Last orders",
+   "title": "Share your receipt"
+  }
+ }
+}

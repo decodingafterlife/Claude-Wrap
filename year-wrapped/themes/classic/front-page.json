@@ -1,0 +1,190 @@
+{
+ "id": "front-page",
+ "name": "Front Page",
+ "blurb": "Your year as a newspaper's year-end special: headlines, columns and an op-ed roast.",
+ "skin": "paper",
+ "backdrop": {
+  "kind": "paper"
+ },
+ "icons": "none",
+ "music": "jazz",
+ "fonts": {
+  "display": "Playfair Display",
+  "body": "Libre Franklin",
+  "brand": "UnifrakturMaguntia"
+ },
+ "colors": {
+  "bg": "#ecebe6",
+  "ink": "#141414",
+  "muted": "#555555",
+  "panel": "#ecebe6",
+  "panel2": "#e2e0d8",
+  "panel_ink": "#141414",
+  "edge": "#141414",
+  "accent": "#c8102e",
+  "accent2": "#141414",
+  "good": "#1a6e46",
+  "bad": "#c8102e",
+  "hud": "#141414"
+ },
+ "labels": {
+  "title": {
+   "where": "Front page",
+   "masthead": "The Daily Prompt",
+   "tag": "Year-end special edition, {year}",
+   "title": "{owner} year with Claude, in print",
+   "cta": "Read the paper",
+   "menu": [],
+   "hint": "Tap the right side to turn the page, the left side to go back. Sound on for the music review."
+  },
+  "sheet": {
+   "where": "By the numbers",
+   "tag": "By the numbers",
+   "playing_since": "Reader since {since}",
+   "class_prefix": "Profile",
+   "chats": "Chats opened",
+   "messages": "Messages sent",
+   "days": "Days in the paper",
+   "words_you": "Words filed by you",
+   "words_claude": "Words filed by Claude",
+   "novels": "Claude filed about {novels} novels’ worth of copy, {ratio} words for every one of yours."
+  },
+  "vibes": {
+   "where": "By the numbers",
+   "tag": "Unconfirmed reports",
+   "note": "Our sources had no export, so these figures are estimates."
+  },
+  "clock": {
+   "where": "Daily habits",
+   "tag": "Sources confirm",
+   "title": "Most active at {hour}",
+   "streak": "Longest run without a day off",
+   "streak_note": "{start} to {end}.",
+   "heat_note": "Midnight at left, 11pm at right. {late}% of messages were filed between 10pm and 5am."
+  },
+  "npc": {
+   "where": "Letters to the editor",
+   "who": "Claude, staff columnist"
+  },
+  "quests": {
+   "where": "Top stories",
+   "tag": "Top stories",
+   "title": "The stories that defined {year}"
+  },
+  "map": {
+   "where": "The year in review",
+   "tag": "The year in review",
+   "title": "Month by month"
+  },
+  "boss": {
+   "where": "Breaking news",
+   "tag": "Breaking: marathon session",
+   "default_name": "The longest chat",
+   "stat": "Messages exchanged",
+   "note": "{date}, about {hours} hours from first message to last."
+  },
+  "inv": {
+   "where": "Classifieds",
+   "tag": "Classifieds",
+   "title": "The receipts",
+   "items": {
+    "thanks": "Thank-yous",
+    "corrections": "Try-agains",
+    "why": "“But why?”",
+    "shorter": "Requests for shorter",
+    "em_claude": "Em dashes from Claude",
+    "abs_right": "“You’re absolutely right”",
+    "midnight": "Messages after midnight",
+    "code": "Code blocks",
+    "files": "Files shared"
+   }
+  },
+  "code": {
+   "where": "Technology section",
+   "tag": "Technology",
+   "title": "{prompts} prompts filed from the terminal"
+  },
+  "ach": {
+   "where": "Honors list",
+   "intro": "If {year} gave out awards, you’d get:"
+  },
+  "select": {
+   "where": "Exclusive",
+   "tag": "Exclusive",
+   "title": "Who is {player}, really?"
+  },
+  "class": {
+   "where": "Profile",
+   "tag": "The profile",
+   "vibe": "Based on unconfirmed reports"
+  },
+  "cut": {
+   "where": "Picture of the year",
+   "tag": "Illustration of the year"
+  },
+  "poem": {
+   "where": "Poetry corner",
+   "tag": "Poetry corner"
+  },
+  "rap": {
+   "where": "Music review",
+   "tag": "Music: the single of the year",
+   "play": "Play the single",
+   "beat": "Instrumental"
+  },
+  "roast": {
+   "where": "Opinion",
+   "tag": "Op-ed",
+   "title": "A critical view"
+  },
+  "movie": {
+   "where": "Arts and film",
+   "tag": "Film: {genre}"
+  },
+  "next": {
+   "where": "Horoscope",
+   "tag": "Your {next} horoscope",
+   "who": "From the editor"
+  },
+  "save": {
+   "where": "Share this edition",
+   "tag": "Subscribe and share",
+   "title": "Share this edition",
+   "cards_tag": "Clippings"
+  },
+  "age": {
+   "where": "Readers' age",
+   "tag": "Our columnist estimates your Claude age at"
+  },
+  "genres": {
+   "where": "Sections",
+   "tag": "Your lead section",
+   "title": "Your top sections"
+  },
+  "eras": {
+   "where": "The year in editions",
+   "tag": "The {year} editions"
+  },
+  "word": {
+   "where": "Headline word",
+   "tag": "Headline word of the year"
+  },
+  "bingo": {
+   "where": "Puzzle page",
+   "tag": "The puzzle page"
+  },
+  "love": {
+   "where": "Letters page",
+   "tag": "Letters page: your love language"
+  },
+  "twin": {
+   "where": "Book review",
+   "tag": "Our critic compares you to"
+  },
+  "scale": {
+   "where": "By the numbers",
+   "tag": "By the numbers",
+   "title": "Your year, measured in famous books and journeys"
+  }
+ }
+}

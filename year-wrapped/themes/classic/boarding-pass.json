@@ -1,0 +1,188 @@
+{
+ "id": "boarding-pass",
+ "name": "Boarding Pass",
+ "blurb": "Your year as a round-the-world trip: boarding passes, a departures board and passport stamps.",
+ "skin": "ticket",
+ "backdrop": {
+  "kind": "sky"
+ },
+ "icons": "none",
+ "music": "lofi",
+ "fonts": {
+  "display": "Barlow Condensed",
+  "body": "Barlow"
+ },
+ "colors": {
+  "bg": "#10233f",
+  "ink": "#ffffff",
+  "muted": "#5a6b85",
+  "panel": "#ffffff",
+  "panel2": "#f1ede3",
+  "panel_ink": "#10233f",
+  "edge": "#10233f",
+  "accent": "#e2462f",
+  "accent2": "#f2b134",
+  "good": "#1f8a5b",
+  "bad": "#e2462f",
+  "hud": "#ffffff"
+ },
+ "labels": {
+  "title": {
+   "where": "Departures",
+   "tag": "Flight CL{yy}, now boarding",
+   "title": "{owner} {year} with Claude",
+   "cta": "Board now",
+   "menu": [],
+   "hint": "Tap the right side for the next gate, the left side to go back. Sound on for in-flight entertainment."
+  },
+  "sheet": {
+   "where": "Boarding pass",
+   "tag": "Boarding pass",
+   "playing_since": "Flying since {since}",
+   "class_prefix": "Class",
+   "chats": "Flights taken",
+   "messages": "Messages sent",
+   "days": "Days in the air",
+   "words_you": "Words you packed",
+   "words_claude": "Words Claude carried back",
+   "novels": "That’s about {novels} novels of in-flight reading, {ratio} words back for every one you sent."
+  },
+  "vibes": {
+   "where": "Boarding pass",
+   "tag": "Standby pass",
+   "note": "No export on file, so these are estimates."
+  },
+  "clock": {
+   "where": "Departures board",
+   "tag": "Departures board",
+   "title": "Usual departure: {hour}",
+   "streak": "Longest run of daily flights",
+   "streak_note": "{start} to {end}.",
+   "heat_note": "Midnight at left, 11pm at right. {late}% of your messages were red-eyes (10pm to 5am)."
+  },
+  "npc": {
+   "where": "Announcements",
+   "who": "Claude, from the flight deck"
+  },
+  "quests": {
+   "where": "Top destinations",
+   "tag": "Top destinations",
+   "title": "Where {year} took you"
+  },
+  "map": {
+   "where": "Itinerary",
+   "tag": "Itinerary",
+   "title": "Your {year} route"
+  },
+  "boss": {
+   "where": "Longest flight",
+   "tag": "Longest flight of the year",
+   "default_name": "The long haul",
+   "stat": "Messages on board",
+   "note": "{date}, about {hours} hours in the air."
+  },
+  "inv": {
+   "where": "Baggage claim",
+   "tag": "Baggage claim",
+   "title": "In your luggage",
+   "items": {
+    "thanks": "Thank-yous",
+    "corrections": "Try-agains",
+    "why": "“But why?”",
+    "shorter": "Asked for shorter",
+    "em_claude": "Em dashes from Claude",
+    "abs_right": "“You’re absolutely right”",
+    "midnight": "Red-eye messages",
+    "code": "Code blocks",
+    "files": "Files checked in"
+   }
+  },
+  "code": {
+   "where": "Connecting flight",
+   "tag": "Connecting flight: Claude Code",
+   "title": "{prompts} prompts from the terminal"
+  },
+  "ach": {
+   "where": "Passport stamps",
+   "intro": "If {year} gave out awards, you’d get:"
+  },
+  "select": {
+   "where": "Passport control",
+   "tag": "Passport control",
+   "title": "Checking {chats} stamps…"
+  },
+  "class": {
+   "where": "Frequent flyer status",
+   "tag": "Frequent flyer status",
+   "vibe": "Estimated status"
+  },
+  "cut": {
+   "where": "Postcard",
+   "tag": "Greetings from {year}"
+  },
+  "poem": {
+   "where": "In-flight reading",
+   "tag": "In-flight reading"
+  },
+  "rap": {
+   "where": "In-flight entertainment",
+   "tag": "In-flight entertainment",
+   "play": "Play with voice",
+   "beat": "Music only"
+  },
+  "roast": {
+   "where": "Turbulence",
+   "tag": "Turbulence ahead",
+   "title": "Please fasten your seatbelt"
+  },
+  "movie": {
+   "where": "Now playing on board",
+   "tag": "Now playing: {genre}"
+  },
+  "next": {
+   "where": "Next destination",
+   "tag": "Next destination: {next}",
+   "who": "Your captain"
+  },
+  "save": {
+   "where": "Gate closed",
+   "tag": "Thanks for flying",
+   "title": "Share your boarding pass",
+   "cards_tag": "Boarding passes"
+  },
+  "age": {
+   "where": "Passenger age",
+   "tag": "Passenger age on your Claude ticket"
+  },
+  "genres": {
+   "where": "Top destinations",
+   "tag": "Your top destination",
+   "title": "Your top destinations"
+  },
+  "eras": {
+   "where": "Itinerary",
+   "tag": "Your {year} itinerary"
+  },
+  "word": {
+   "where": "Boarding call",
+   "tag": "Your boarding call of the year"
+  },
+  "bingo": {
+   "where": "Passport stamps",
+   "tag": "Passport stamps"
+  },
+  "love": {
+   "where": "In-flight service",
+   "tag": "Your in-flight service"
+  },
+  "twin": {
+   "where": "Seatmate",
+   "tag": "Your seatmate is"
+  },
+  "scale": {
+   "where": "Distance flown",
+   "tag": "Distance flown",
+   "title": "Your year, measured in famous books and journeys"
+  }
+ }
+}
