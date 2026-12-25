@@ -46,7 +46,7 @@ Open a new chat and send:
  
 Claude builds it from what it already knows about you. It's ready in a minute or two.
  
-### Full Wrap (exact numbers)
+### Full Wrap (recommended)
  
 For exact stats, give Claude your chat history:
  
