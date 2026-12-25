@@ -50,8 +50,8 @@ Claude builds it from what it already knows about you. It's ready in a minute or
  
 For exact stats, give Claude your chat history:
  
-1. On claude.ai in a browser, open **Settings › Privacy › Export data** and select **Export**.
-2. You'll get an email with a download link. Open it while signed in and **download only the conversations file**:
+1. On claude.ai in a browser, open **Settings › Privacy › Export data**, choose custom date range from Jan 2026 to the current date and select **Export**.
+2. After OTP verification, you'll get an email with a download link. Open it while signed in and **download only the conversations file**:
    - If you get one zip (`data-….zip`), download that.
    - If you get a small `manifest.json` with several links, open it and download **just `conversations-000.zip`** (the one with `conversations.json` inside). Skip the rest.
 3. Open a new chat, **attach that file** and send:
